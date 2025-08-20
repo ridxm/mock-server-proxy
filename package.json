@@ -1,10 +1,10 @@
 {
-  "name": "json-mock-server",
+  "name": "mock-server-proxy",
   "version": "0.1.0",
   "description": "Lightweight local API mock + proxy server. Serves JSON files when present, otherwise proxies to the real API.",
   "type": "module",
   "bin": {
-    "json-mock-server": "bin/json-mock-server.js"
+    "mock-server-proxy": "bin/json-mock-server.js"
   },
   "main": "src/server.js",
   "keywords": [
@@ -32,10 +32,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/json-mock-server.git"
+    "url": "git+https://github.com/ridxm/mock-server-proxy.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/json-mock-server/issues"
+    "url": "https://github.com/ridxm/mock-server-proxy/issues"
   },
-  "homepage": "https://github.com/yourusername/json-mock-server#readme"
+  "homepage": "https://github.com/ridxm/mock-server-proxy#readme"
 }

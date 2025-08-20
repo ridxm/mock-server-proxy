@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "🚀 Testing json-mock-server"
+echo "🚀 Testing mock-server-proxy"
 echo "================================"
 
 # Start the server in the background

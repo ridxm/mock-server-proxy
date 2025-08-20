@@ -1,4 +1,4 @@
-# json-mock-server
+# mock-server-proxy
 
 > Lightweight local API mock + proxy server. Serves JSON files when present, otherwise proxies to the real API.
 
@@ -23,10 +23,10 @@ A simple local API mock server that lets you build frontends before the backend 
 
 ```bash
 # Install globally
-npm i -g json-mock-server
+npm i -g mock-server-proxy
 
 # Start with example mocks
-json-mock-server --dir ./mocks --port 5050
+mock-server-proxy --dir ./mocks --port 5050
 
 # Test it
 curl http://localhost:5050/users/42
@@ -49,25 +49,25 @@ curl http://localhost:5050/users/42
 ### Install
 
 ```bash
-npm i -g json-mock-server
+npm i -g mock-server-proxy
 ```
 
 ### Run with mocks only
 
 ```bash
-json-mock-server --dir ./mocks --port 5050
+mock-server-proxy --dir ./mocks --port 5050
 ```
 
 ### Run with proxy and record
 
 ```bash
-json-mock-server --dir ./mocks --port 5050 --proxy https://api.example.com --record
+mock-server-proxy --dir ./mocks --port 5050 --proxy https://api.example.com --record
 ```
 
 ### Use without install
 
 ```bash
-npx json-mock-server --dir ./mocks --port 5050 --proxy https://api.example.com
+npx mock-server-proxy --dir ./mocks --port 5050 --proxy https://api.example.com
 ```
 
 ## Examples
@@ -212,7 +212,7 @@ Defaults: status 200, no extra headers, no delay.
 When no mock file exists and `--proxy` is set, requests are forwarded to the real API:
 
 ```bash
-json-mock-server --dir ./mocks --port 5050 --proxy https://api.example.com
+mock-server-proxy --dir ./mocks --port 5050 --proxy https://api.example.com
 ```
 
 ### Record Mode
@@ -220,7 +220,7 @@ json-mock-server --dir ./mocks --port 5050 --proxy https://api.example.com
 Automatically save real API responses as mock files:
 
 ```bash
-json-mock-server --dir ./mocks --port 5050 --proxy https://api.example.com --record
+mock-server-proxy --dir ./mocks --port 5050 --proxy https://api.example.com --record
 ```
 
 ## Dynamic Parameters
@@ -260,8 +260,8 @@ Run the included test script to see all features in action:
 ## Development
 
 ```bash
-git clone https://github.com/yourusername/json-mock-server.git
-cd json-mock-server
+git clone https://github.com/ridxm/mock-server-proxy.git
+cd mock-server-proxy
 npm install
 npm link
 ```
