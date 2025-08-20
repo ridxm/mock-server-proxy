@@ -1,0 +1,19 @@
+{
+  "headers": { "x-wildcard": "true" },
+  "body": {
+    "path": "{{rest}}",
+    "feed_items": [
+      {
+        "id": 1,
+        "type": "post",
+        "content": "This is a feed item for path: {{rest}}"
+      },
+      {
+        "id": 2,
+        "type": "story",
+        "content": "Another item in the feed"
+      }
+    ],
+    "total": 2
+  }
+}

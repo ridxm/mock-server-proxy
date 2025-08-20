@@ -1,0 +1,21 @@
+{
+  "delay": 200,
+  "body": {
+    "query": "{{q}}",
+    "results": [
+      {
+        "id": 1,
+        "title": "Search result for {{q}}",
+        "description": "This is a mock search result for the query: {{q}}"
+      },
+      {
+        "id": 2,
+        "title": "Another result for {{q}}",
+        "description": "Another mock result for your search"
+      }
+    ],
+    "total": 2,
+    "page": "{{page}}",
+    "limit": "{{limit}}"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": 201,
+  "headers": { 
+    "x-auth-token": "mock-jwt-token",
+    "set-cookie": "session=mock-session-id; HttpOnly"
+  },
+  "body": { 
+    "token": "abc123", 
+    "user": { 
+      "id": 1, 
+      "name": "rhea",
+      "email": "rhea@example.com"
+    },
+    "expires_in": 3600
+  }
+}

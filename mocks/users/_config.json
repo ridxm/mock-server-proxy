@@ -1,0 +1,7 @@
+{
+  "latency": 80,
+  "headers": { 
+    "cache-control": "no-store",
+    "x-api-version": "v1"
+  }
+}
